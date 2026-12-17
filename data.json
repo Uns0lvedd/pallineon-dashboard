@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-12T23:54:12.323Z",
+  "generatedAt": "2026-12-17T18:09:41.255Z",
   "config": {
     "propertyName": {
       "en": "Pallineon · Room 1",
@@ -403,6 +403,67 @@
         "date": "2026-09-30",
         "source": "ECB"
       }
+    },
+    {
+      "month": "2026-10",
+      "source": "PALLINEON_R_1_OCTOBER_2026.xlsx",
+      "rates": {
+        "envFeePerNight": 8,
+        "vat": 0.13,
+        "cityTax": 0.0075,
+        "mgmtFee": 0.2,
+        "cleaningPerOrder": 35,
+        "commission": {
+          "airbnb": 0.155,
+          "booking": 0.166
+        }
+      },
+      "platforms": {
+        "airbnb": {
+          "gross": 2106.25,
+          "commission": 326.47,
+          "netOfCommission": 1779.78,
+          "nights": 25,
+          "envFee": 200,
+          "afterFee": 1579.78,
+          "vat": 205.37,
+          "cityTax": 11.85,
+          "mgmtFee": 313.96,
+          "orders": 6,
+          "cleaning": 210,
+          "internet": 28.9,
+          "improvements": 155,
+          "ownerPayment": 654.71,
+          "label": "AIRBNB",
+          "note": "yearly third party insurance - 145"
+        },
+        "booking": {
+          "gross": 0,
+          "commission": 0,
+          "netOfCommission": 0,
+          "nights": 0,
+          "envFee": 0,
+          "afterFee": 0,
+          "vat": 0,
+          "cityTax": 0,
+          "mgmtFee": 0,
+          "orders": 0,
+          "cleaning": 0,
+          "internet": 0,
+          "improvements": 0,
+          "ownerPayment": 0,
+          "label": "Booking"
+        }
+      },
+      "statedTotal": 654.71,
+      "warnings": [],
+      "ownerPayment": 654.71,
+      "checks": [],
+      "fx": {
+        "rate": 3.495,
+        "date": "2026-10-30",
+        "source": "ECB"
+      }
     }
   ],
   "bills": [
@@ -438,7 +499,11 @@
       "paidDate": "2026-11-04",
       "reference": "RF199010580000100854023O3",
       "note": null,
-      "fx": null
+      "fx": {
+        "rate": 3.6069,
+        "date": "2026-11-30",
+        "source": "ECB"
+      }
     }
   ]
 }
